@@ -4,32 +4,32 @@
 <text x="22" y="31" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" fill="#2675d8">Languages in recent projects</text>
 <text x="22" y="53" font-family="Arial,Helvetica,sans-serif" font-size="11" fill="#576274">100 recent original repos · equal weight · source only</text>
 <rect x="22" y="68" width="404" height="10" rx="5" fill="#eef0f3"/>
-<rect x="22.00" y="68" width="173.81" height="10" fill="#dea584"/>
-<rect x="195.81" y="68" width="84.91" height="10" fill="#f1e05a"/>
-<rect x="280.72" y="68" width="56.12" height="10" fill="#3572a5"/>
-<rect x="336.84" y="68" width="40.98" height="10" fill="#89e051"/>
-<rect x="377.82" y="68" width="29.75" height="10" fill="#e34c26"/>
-<rect x="407.58" y="68" width="8.95" height="10" fill="#563d7c"/>
-<rect x="416.53" y="68" width="7.09" height="10" fill="#555555"/>
-<rect x="423.62" y="68" width="1.16" height="10" fill="#3178c6"/>
-<rect x="424.78" y="68" width="0.49" height="10" fill="#718096"/>
+<rect x="22.00" y="68" width="166.20" height="10" fill="#dea584"/>
+<rect x="188.20" y="68" width="88.71" height="10" fill="#f1e05a"/>
+<rect x="276.91" y="68" width="56.12" height="10" fill="#3572a5"/>
+<rect x="333.02" y="68" width="40.52" height="10" fill="#89e051"/>
+<rect x="373.54" y="68" width="29.92" height="10" fill="#e34c26"/>
+<rect x="403.46" y="68" width="9.03" height="10" fill="#563d7c"/>
+<rect x="412.49" y="68" width="7.09" height="10" fill="#555555"/>
+<rect x="419.58" y="68" width="4.53" height="10" fill="#718096"/>
+<rect x="424.11" y="68" width="1.16" height="10" fill="#3178c6"/>
 <rect x="425.27" y="68" width="0.30" height="10" fill="#f34b7d"/>
 <rect x="425.57" y="68" width="0.25" height="10" fill="#000080"/>
 <rect x="425.82" y="68" width="0.16" height="10" fill="#718096"/>
 <circle cx="26" cy="104" r="4" fill="#dea584"/>
-<text x="36" y="108" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Rust 43.02%</text>
+<text x="36" y="108" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Rust 41.14%</text>
 <circle cx="26" cy="129" r="4" fill="#f1e05a"/>
-<text x="36" y="133" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">JavaScript 21.02%</text>
+<text x="36" y="133" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">JavaScript 21.96%</text>
 <circle cx="26" cy="154" r="4" fill="#3572a5"/>
 <text x="36" y="158" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Python 13.89%</text>
 <circle cx="26" cy="179" r="4" fill="#89e051"/>
-<text x="36" y="183" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Shell 10.14%</text>
+<text x="36" y="183" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Shell 10.03%</text>
 <circle cx="237" cy="104" r="4" fill="#e34c26"/>
-<text x="247" y="108" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">HTML 7.37%</text>
+<text x="247" y="108" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">HTML 7.41%</text>
 <circle cx="237" cy="129" r="4" fill="#563d7c"/>
-<text x="247" y="133" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">CSS 2.21%</text>
+<text x="247" y="133" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">CSS 2.23%</text>
 <circle cx="237" cy="154" r="4" fill="#555555"/>
 <text x="247" y="158" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">C 1.76%</text>
-<circle cx="237" cy="179" r="4" fill="#3178c6"/>
-<text x="247" y="183" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">TypeScript 0.29%</text>
+<circle cx="237" cy="179" r="4" fill="#718096"/>
+<text x="247" y="183" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#354052">Ruby 1.12%</text>
 </svg>
